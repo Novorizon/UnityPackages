@@ -2,6 +2,10 @@
 
 Novorizon 的 Unity 2022.3 多包仓库。基础组件库保留 **Framework** 名称，各功能独立为 UPM package，共用代码仓库和发行标签。当前发行：`v0.1.0-preview.37`。主线准备 `v0.1.0-preview.38`，合并了 GPU 动画包。
 
+## 独立安装 Resources
+
+[Resources 资源包](Standalone/com.novorizon.framework.resources/README.md) 使用静态 ResourceManager 和独立的 Asset<T> 引用。Git 安装路径为 `?path=/Standalone/com.novorizon.framework.resources`，使用时固定到包含该目录的提交。原聚合发行版仍使用旧适配器，两者互斥。切换前移除旧包，按迁移说明更新程序集和热更基线。
+
 ## 包与职责
 
 | 包 | 职责 |

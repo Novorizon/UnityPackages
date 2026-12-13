@@ -1,0 +1,18 @@
+{
+  "name": "com.novorizon.framework.resources",
+  "version": "0.18.0-preview.1",
+  "displayName": "Novorizon Resources",
+  "description": "Optional shared resource facade for YooAsset 2.3.18.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.novorizon.framework": "0.18.0-preview.9",
+    "com.tuyoogame.yooasset": "2.3.18"
+  },
+  "samples": [
+    {
+      "displayName": "Resource Demo",
+      "description": "Initialize DefaultPackage, load a TextAsset with cancellation, and release each successful load.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}
